@@ -22,14 +22,14 @@ Credit card fraud detection is a highly imbalanced classification problem where 
 ### 1) Data Preprocessing
 - Exploratory Data Analysis (EDA)
 - Class distribution inspection
-- Train/test split with stratification (recommended)
-- Feature scaling where required (e.g., `Amount`)
+- Train/test split with stratification 
+- Feature scaling where required 
 
 ### 2) Handling Class Imbalance
-Depending on the implementation, the pipeline may include:
+Depending on the implementation, the pipeline include:
 - Sampling-based approaches (e.g., oversampling/undersampling)
 - Model-based handling (class weights, thresholding)
-- Before vs After comparisons (if applicable)
+- Before vs After comparisons 
 
 ### 3) Ensemble Learning Models
 Models compared in this project may include:
@@ -47,7 +47,7 @@ Accuracy can be misleading for fraud detection. Therefore, we emphasize:
 - F1-Score
 - ROC-AUC
 - Confusion Matrix
-- ROC curve comparisons (and PR curve if available)
+- ROC curve and PR curve comparisons 
 
 Special focus is placed on **Recall / F1 for the Fraud class**, since missing fraudulent transactions can be costly.
 
@@ -57,7 +57,7 @@ Special focus is placed on **Recall / F1 for the Fraud class**, since missing fr
 - Cross-model performance comparison
 - Summary tables and visualizations (ROC curves / metric comparisons) included in the notebook
 
-## Key Findings (High-Level)
+## Key Findings 
 
 - Ensemble methods typically outperform single baseline models on imbalanced fraud detection
 - Boosting and stacking can improve minority-class detection performance
